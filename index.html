@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      color: white;
+      text-align: center;
+    }
+    .card {
+      background: rgba(255,255,255,0.15);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 420px;
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+    }
+    button {
+      background: white;
+      color: #ff4f7a;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1em;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ffe6ec;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hey Sharon ❤️</h1>
+    <p>
+      From the moment you came into my life,<br>
+      everything started feeling more beautiful.
+    </p>
+    <h2>Sharon, will you be my Valentine? 💘</h2>
+    <button onclick="yesClicked()">YES 💕</button>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="
+          display:flex;
+          align-items:center;
+          justify-content:center;
+          height:100vh;
+          text-align:center;
+          font-family:'Segoe UI', sans-serif;
+          color:white;
+          background:linear-gradient(to right,#ff758c,#ff7eb3);
+        ">
+          <div>
+            <h1>Yaaay Sharon!!! 💖🎉</h1>
+            <p style="font-size:1.2em;">
+              You just made me the happiest person alive.<br>
+              I love you always ❤️
+            </p>
+          </div>
+        </div>
+      `;
+    }
+  </script>
+</body>
+</html>
